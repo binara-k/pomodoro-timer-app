@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/your-kit-id.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Pomodoro Timer</h1>
+    <div class="timer">
+      <span id="minutes">25</span>:<span id="seconds">00</span>
+    </div>
+    <div class="controls">
+      <button id="start"><i class="fa-solid fa-play"></i> Start</button>
+      <button id="pause"><i class="fa-solid fa-pause"></i> Pause</button>
+      <button id="reset"><i class="fa-solid fa-rotate-right"></i> Reset</button>
+    </div>
+    <div class="session-info">
+      <p>Session: <span id="session-count">1</span></p>
+      <p>Status: <span id="status">Focus</span></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
