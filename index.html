@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,24 +6,64 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pomodoro Timer</title>
   <link rel="stylesheet" href="style.css">
-  <script src="https://kit.fontawesome.com/your-kit-id.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
   <div class="container">
-    <h1>Pomodoro Timer</h1>
+    <h1><i class="fa-solid fa-clock"></i> Pomodoro Timer</h1>
+
+    <div class="settings">
+      <h2>Timer Settings</h2>
+
+      <div class="setting-group">
+        <label for="focus-duration">Focus Duration (minutes)</label>
+        <input type="number" id="focus-duration" min="1" max="180" value="25">
+      </div>
+
+      <div class="setting-group">
+        <label for="break-duration">Break Duration (minutes)</label>
+        <input type="number" id="break-duration" min="1" max="60" value="5">
+      </div>
+
+      <button id="apply-settings">
+        <i class="fa-solid fa-check"></i> Apply Settings
+      </button>
+    </div>
+
     <div class="timer">
       <span id="minutes">25</span>:<span id="seconds">00</span>
     </div>
+
+    <h2 id="session-title">Focus Time</h2>
+
     <div class="controls">
-      <button id="start"><i class="fa-solid fa-play"></i> Start</button>
-      <button id="pause"><i class="fa-solid fa-pause"></i> Pause</button>
-      <button id="reset"><i class="fa-solid fa-rotate-right"></i> Reset</button>
+      <button id="start">
+        <i class="fa-solid fa-play"></i> Start
+      </button>
+
+      <button id="pause">
+        <i class="fa-solid fa-pause"></i> Pause
+      </button>
+
+      <button id="reset">
+        <i class="fa-solid fa-rotate-right"></i> Reset
+      </button>
     </div>
+
     <div class="session-info">
-      <p>Session: <span id="session-count">1</span></p>
+      <p>Completed Sessions: <span id="session-count">0</span></p>
       <p>Status: <span id="status">Focus</span></p>
     </div>
+
+    <div class="sound-setting">
+      <label>
+        <input type="checkbox" id="sound-toggle" checked>
+        Enable Sound Notifications
+      </label>
+    </div>
   </div>
+
   <script src="script.js"></script>
 </body>
 </html>
