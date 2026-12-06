@@ -1,3 +1,4 @@
+
 * {
   margin: 0;
   padding: 0;
@@ -9,66 +10,161 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
-  background: #72bbe8;
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #72bbe8, #a8d8f0);
 }
 
 .container {
   background: #fff;
   padding: 30px;
-  border-radius: 12px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
   text-align: center;
-  width: 320px;
+  width: 380px;
+  max-width: 100%;
 }
 
 h1 {
   margin-bottom: 20px;
   color: #2196F3;
+  font-size: 27px;
+}
+
+.settings {
+  background: #f1f8ff;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.settings h2 {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.setting-group {
+  text-align: left;
+  margin-bottom: 12px;
+}
+
+.setting-group label {
+  display: block;
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+.setting-group input {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+.setting-group input:focus {
+  border-color: #2196F3;
+}
+
+#apply-settings {
+  background: #2196F3;
+  color: white;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#apply-settings:hover {
+  background: #1976D2;
 }
 
 .timer {
-  font-size: 48px;
+  font-size: 55px;
   font-weight: bold;
-  margin: 20px 0;
+  margin: 20px 0 10px;
   color: #333;
 }
 
+#session-title {
+  color: #2196F3;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
 .controls button {
-  margin: 5px;
-  padding: 10px 15px;
+  padding: 10px 14px;
   border: none;
   border-radius: 8px;
   cursor: pointer;
-  font-size: 16px;
-  transition: background 0.2s;
+  font-size: 14px;
+  color: white;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.controls button:hover {
+  transform: translateY(-2px);
 }
 
 #start {
   background: #4CAF50;
-  color: white;
 }
+
 #start:hover {
   background: #388E3C;
 }
 
 #pause {
   background: #FFC107;
-  color: white;
+  color: #333;
 }
+
 #pause:hover {
   background: #FFB300;
 }
 
 #reset {
   background: #F44336;
-  color: white;
 }
+
 #reset:hover {
   background: #D32F2F;
 }
 
 .session-info {
   margin-top: 20px;
+  line-height: 1.8;
   color: #555;
+}
+
+.sound-setting {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #444;
+}
+
+.sound-setting input {
+  margin-right: 5px;
+  accent-color: #2196F3;
+}
+
+@media (max-width: 400px) {
+  .container {
+    padding: 20px;
+  }
+
+  .timer {
+    font-size: 45px;
+  }
 }
