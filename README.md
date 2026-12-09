@@ -2,6 +2,10 @@
 
 A productivity timer built using HTML, CSS, and JavaScript, following the Pomodoro Technique. It helps users manage their time by alternating between focused work sessions and short breaks.
 
+## Application Screenshot
+
+![Pomodoro Timer Application](screenshots/pomodoro.png)
+
 ## Features
 
 - **Customizable Focus Duration:** Set focus sessions from 1 to 180 minutes.
@@ -26,11 +30,13 @@ A productivity timer built using HTML, CSS, and JavaScript, following the Pomodo
 ## Project Structure
 
 ```text
-Pomodoro-Timer/
+pomodoro-timer-app/
 │
 ├── index.html
 ├── style.css
 ├── script.js
+├── screenshots/
+│   └── pomodoro.png
 └── README.md
 ```
 
@@ -41,13 +47,13 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-https://github.com/binara-k/pomodoro-timer-app.git
+git clone https://github.com/binara-k/pomodoro-timer-app.git
 ```
 
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd pomodoro-timer
+cd pomodoro-timer-app
 ```
 
 ### 3. Run the Application
@@ -83,6 +89,6 @@ This project helped me practise:
 - Storing and retrieving data using the Local Storage API.
 - Updating webpage content dynamically using the DOM.
 
-## Author
+## Developer
 
 **Binara Karunathilake**
